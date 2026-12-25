@@ -7,3 +7,4 @@ I initiated this project to finish over 25th Dec's holiday season. I wanted to t
 
 Algorithm resolved 
 1. Counting DNA base pairs (textbook single pass algorithm)
+2. Writing in-place algorithm to make RNA from DNA
